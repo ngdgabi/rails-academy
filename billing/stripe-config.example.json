@@ -1,0 +1,34 @@
+{
+  "mode": "prelaunch",
+  "currencies": {
+    "hu": "HUF",
+    "en": "USD",
+    "zh": "CNY"
+  },
+  "products": {
+    "pro_builder": {
+      "monthly_price_id": "price_REPLACE_PRO_MONTHLY",
+      "annual_price_id": "price_REPLACE_PRO_ANNUAL",
+      "entitlements": [
+        "pro_agentic_labs",
+        "pro_blueprints",
+        "rails_cloud_mentor",
+        "verified_certificate"
+      ]
+    },
+    "team_academy": {
+      "monthly_price_id": "price_REPLACE_TEAM_MONTHLY",
+      "annual_price_id": "price_REPLACE_TEAM_ANNUAL",
+      "min_seats": 5,
+      "entitlements": [
+        "pro_agentic_labs",
+        "pro_blueprints",
+        "rails_cloud_mentor",
+        "verified_certificate",
+        "team_lms_analytics",
+        "sso_saml"
+      ]
+    }
+  },
+  "promo_codes": ["RAILSLAUNCH25", "BUDAPEST2026", "AGENTIC50"]
+}

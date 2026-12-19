@@ -1,0 +1,687 @@
+// Complete trilingual UI dictionary for Ruby on Rails Academy (Magyar / English / 简体中文)
+window.RAILS_ACADEMY_I18N = {
+  hu: {
+    brandName: "Rails Academy",
+    brandTag: "HU · EN · 中文",
+    nav: {
+      curriculum: "Tananyag (54)",
+      arcade: "Játékterem",
+      agentic: "Ágens Stúdió",
+      weather: "Időjárás Lab",
+      pricing: "Pro & Indulás",
+      ecosystem: "Ökoszisztéma",
+      startCta: "Tanulás indítása"
+    },
+    hero: {
+      eyebrow: "RUBY ON RAILS ACADEMY · TRILINGVÁLIS & ÁGENS-NATÍV KÉPZÉS",
+      titleLine1: "Tanuld meg a Rails 8-at",
+      titleLine2: "lépésről lépésre, ágensekkel",
+      subtitle: "54 interaktív tanóra, beépített Ruby & Active Record lépésenkénti nyomkövető, Weather Desk nil vs 0 °C szimulátor, Hotwire, Kamal 2 és Ágens-natív MCP/Rails 8 projektek — magyarul, angolul és kínaiul.",
+      ctaPrimary: "1. tanóra megnyitása",
+      ctaAgentic: "Ágens Stúdió felfedezése",
+      ctaPro: "Pro előnézet & Csomagok",
+      statLessons: "Interaktív tanóra",
+      statGames: "Játszható lab & játék",
+      statLanguages: "Teljes nyelv (HU/EN/中文)",
+      statAgentic: "Ágens & MCP modul",
+      stageBadge: "ÉLŐ VÉGREHAJTÁSI SZÍNPAD · RAILS C DEBUGGER",
+      stageHint: "Próbáld ki azonnal — léptesd a Ruby/Rails kódot soronként!"
+    },
+    tracks: {
+      eyebrow: "KÉPZÉSI ÚTVONALAK",
+      title: "Az első puts-tól az autonóm Rails 8 ágensekig",
+      subtitle: "Teljes Ruby 3.4 + Rails 8 tananyag 7 sávban: MVC, Hotwire, Solid Trifecta, Kamal 2, Időjárás záróprojekt és 9 új Ágens AI & SaaS modul.",
+      allTracks: "Összes tanóra",
+      freeOnly: "Ingyenes mag",
+      proOnly: "Pro & Ágens Pro",
+      searchPlaceholder: "Keresés tanórákra (pl. ActiveRecord, Turbo, Solid Queue, MCP, Kamal, nil)...",
+      completedOf: "teljesítve",
+      openLesson: "Tanóra megnyitása",
+      proLocked: "Pro előnézet",
+      freeBadge: "INGYENES",
+      proBadge: "PRO",
+      agenticBadge: "ÁGENS",
+      doneBadge: "KÉSZ",
+      stepCount: "lépés",
+      list: {
+        foundations: { name: "1. Ruby & Rails Alapok", desc: "Objektumok, szimbólumok, blokkok/lambdák, `unless`, tömbök & hash-ek, mixin-ek, `&.` nil-biztonság, pattern matching, kivételek és Rails filozófia." },
+        mvc: { name: "2. Rails MVC & Active Record", desc: "RESTful útvonalak, kontrollerek & Strong Parameters, migrációk, `has_many`/`belongs_to`, validációk, N+1 elleni `includes`, ERB és `rails c`." },
+        hotwire: { name: "3. Hotwire & Solid Trifecta", desc: "Turbo Drive & Frames, valós idejű Turbo Streams, Stimulus JS, Active Job + Solid Queue, Action Mailer/Text, Action Cable és Solid Cache." },
+        production: { name: "4. Éles Rails 8 & Időjárás-projekt", desc: "Rails 8 Auth, Kamal 2, Active Storage, API mód, multi-tenant, I18n, Service objektumok, tesztek, SQLite WAL + 6 részes Időjárás ActiveRecord záróprojekt." },
+        llm: { name: "5. AI SDK-k & Streaming Rubyban", desc: "Anthropic Ruby SDK, OpenAI / RubyLLM valós idejű Turbo Stream továbbítás és strukturált JSON Tool sémák." },
+        agentic: { name: "6. Ágens-alapú Rails Rendszerek (ÚJ)", desc: "ReAct tool-calling ciklus, saját Ruby/Rails MCP szerver, Solid Queue többágensű felügyelet, teszt-vezérelt önjavítás, pgvector RAG és Pundit policy." },
+        extensions: { name: "7. Ipari SaaS Pro Kiterjesztések (ÚJ)", desc: "Nagy terhelésű Rails 8 indexelés és teljesítmény, Stripe + Pay gem SaaS számlázás és az Autonóm Rails SaaS Auditor záróprojekt." }
+      }
+    },
+    workbench: {
+      eyebrow: "INTERAKTÍV MUNKAÁLLOMÁS",
+      codeTitle: "app/models/lesson.rb",
+      stateTitle: "ActiveRecord / MVC Állapot",
+      terminalTitle: "Szimulált rails c terminál",
+      explainTitle: "Mi történik ebben a lépésben?",
+      agenticNoteTitle: "Ágens-alapú Rails felhasználás",
+      btnStepBack: "Előző",
+      btnStepNext: "Következő lépés",
+      btnPlay: "Automatikus lejátszás",
+      btnPause: "Szünet",
+      btnReset: "Újraindítás",
+      btnCopy: "Kód másolása",
+      copied: "Másolva!",
+      btnPrevLesson: "Előző lecke",
+      btnNextLesson: "Következő lecke",
+      quizTitle: "Gyors ellenőrző kérdés",
+      quizCorrect: "Helyes! +25 XP — a lecke teljesítve.",
+      quizWrong: "Nem egészen — nézd meg a magyarázatot, és próbáld újra!",
+      markComplete: "Lecke megjelölése késznek",
+      completedLabel: "Teljesítve ✓",
+      proGateTitle: "Rails Academy Pro tananyag",
+      proGateDesc: "Ez a haladó ágens/SaaS labor a fizetős indulásra előkészített Pro csomag része. Alapítóként egy kattintással feloldhatod tesztelésre, vagy feliratkozhatsz a korai hozzáférésre.",
+      proUnlockBtn: "Pro csomag megtekintése / Teszt feloldás",
+      mentorTitle: "Rails Ágens Mentor",
+      mentorSubtitle: "Helyi determinisztikus + BYOK (OpenAI / Anthropic / Gemini / LM Studio) mód",
+      mentorPlaceholder: "Kérdezz erről a Rails leckéről vagy kérj ágens promptot...",
+      mentorSend: "Küldés",
+      mentorActions: {
+        mvc: "Magyarázd el az MVC / ActiveRecord folyamatot",
+        agentic: "Alakítsd át MCP / Solid Queue eszközzé",
+        agentsMd: "Generálj AGENTS.md Rails szabályt",
+        audit: "Ellenőrizd N+1 / Strong Params / nil hibákra"
+      }
+    },
+    arcade: {
+      eyebrow: "INTERAKTÍV JÁTÉKTEREM · 42+ GYAKORLÓ FORGATÓKÖNYV",
+      title: "Gyakorold a Ruby on Rails-t játékkal, ne csak olvasással",
+      subtitle: "Valódi Rails 8 mérnöki reflexek: élő Időjárás nil vs 0 °C szimulátor, Code Builder, kimenet-jósló, ActiveRecord & Strong Params Aréna, Ágens Router és MCP Biztonsági Lab.",
+      tabs: {
+        weather: "Időjárás-szenzor Lab",
+        builder: "Code Builder",
+        predict: "Kimenet-jósló",
+        activerecord: "ActiveRecord & Params",
+        agentRouter: "Ágens Router Lab",
+        mcpLab: "MCP & Security Lab"
+      },
+      scoreLabel: "Pontszám",
+      streakLabel: "Sorozat",
+      checkAnswer: "Ellenőrzés",
+      nextChallenge: "Következő kihívás",
+      showHint: "Tipp kérése",
+      moveUp: "Fel",
+      moveDown: "Le",
+      weather: {
+        title: "Weather Desk — Ruby `nil` vs `0°C` & ActiveRecord Szimulátor",
+        desc: "A 0 °C valódi fagyásponti mérés, az offline állomás viszont `nil`! Kapcsold az állomásokat, tesztelj fagyhullámot, döntetlent vagy teljes kimaradást, és nézd az élő Ruby/ActiveRecord lekérdezést.",
+        hill: "Hegytető (Hill)",
+        park: "Városi park (Park)",
+        lake: "Tópart (Lake)",
+        online: "Online (Integer)",
+        offline: "Offline (nil)",
+        presetCold: "Fagyhullám (−7, −2, Offline)",
+        presetTie: "Döntetlen (18, 18, 12)",
+        presetZero: "Nulla fok vs Offline (0, −4, Offline)",
+        presetOutage: "Teljes kimaradás (Mind nil)",
+        winnerLabel: "Legmelegebb aktív állomás",
+        noData: "Nincs adat (`nil` — minden állomás offline)",
+        bugNote: "Klasszikus Rails hiba: a `nil.to_i` Rubyban `0`-t ad vissza! Ha fagyhullámban (−7 °C, −2 °C) `to_i`-t hívsz az offline tóra, az 0 °C-kal tévesen megnyeri a versenyt. Használj `.compact` vagy `.where.not(temp_c: nil)` szűrést!"
+      }
+    },
+    agenticStudio: {
+      eyebrow: "ÁGENS-NATÍV RAILS 8 STÚDIÓ",
+      title: "Építs megbízható AI ágenseket és MCP szervereket Ruby on Rails-ben",
+      subtitle: "Miért ideális a Rails 8 autonóm AI ágensekhez? Mert a Solid Queue háttérfeldolgozás, a Turbo Streams valós idejű közvetítés, a Pundit jogosultságkezelés és a `bin/rails test` + RuboCop kör azonnal gyártásba küldhető.",
+      tabGemfile: "Gemfile",
+      tabCode: "app/services/agent.rb",
+      tabAgents: "AGENTS.md / Prompt",
+      tabArch: "Ágens Folyamat",
+      copySnippet: "Sablon másolása",
+      proKitNote: "Pro Blueprint Kit — Tartalmazza a teljes Minitest/RSpec csomagot és CI/CD ellenőrzőt."
+    },
+    pricing: {
+      eyebrow: "FIZETŐS INDULÁSRA FELKÉSZÍTVE · PRO & TEAM",
+      title: "Ingyenes közösségi mag. Skálázható Pro csomagok a bővítéshez.",
+      subtitle: "A 49 ingyenes alaplecke és a fő játékok örökre ingyenesek. A haladó Pro Ágens & SaaS laborok, a felhő alapú Rails Mentor, a tanúsítvány és a csapat-analitika Stripe-kész csomagokkal indul.",
+      monthly: "Havi",
+      annual: "Éves",
+      saveBadge: "−35%",
+      founderSwitchLabel: "Alapítói teszt mód (Pro funkciók helyi feloldása):",
+      founderActive: "Aktív — Minden Pro funkció feloldva",
+      founderInactive: "Inaktív — Ingyenes felhasználói nézet",
+      plans: {
+        free: {
+          name: "Community",
+          audience: "Önálló tanulóknak és junior Rails fejlesztőknek",
+          priceMo: "0 Ft",
+          priceYr: "0 Ft",
+          period: "/ örökre",
+          cta: "Jelenlegi csomag",
+          helper: "Nincs bankkártya, teljes HU / EN / 中文 hozzáférés",
+          features: [
+            "49 ingyenes Ruby & Rails 8 tanóra (MVC, Hotwire, Kamal 2, Ágens alapok)",
+            "Interaktív Step-Through Debugger & rails c nézet",
+            "Weather Desk `nil` vs `0°C` szimulátor & Core Játékterem",
+            "Helyi haladásmentés + JSON export/import",
+            "Magyar, angol és kínai nyelvű teljes felület"
+          ]
+        },
+        pro: {
+          name: "Pro Builder",
+          badge: "Ajánlott",
+          audience: "Full-stack Rails 8 mérnököknek és AI SaaS építőknek",
+          priceMo: "6 990 Ft",
+          priceYr: "4 590 Ft",
+          period: "/ hó",
+          cta: "Csatlakozás a Pro induláshoz",
+          helper: "Stripe Checkout + Pay gem + kuponkód támogatás előkészítve",
+          features: [
+            "Minden a Community csomagból",
+            "Összes Pro Ágens & SaaS labor (pgvector RAG, Pundit Policy, Indexelés, Stripe/Pay, SaaS Auditor)",
+            "Korlátlan Rails AI Mentor (BYOK + felhős relé)",
+            "Letölthető Gemfile + MCP + AGENTS.md kezdőcsomagok",
+            "Hitelesített Rails Academy digitális tanúsítvány (SVG/Nyomtatás)"
+          ]
+        },
+        team: {
+          name: "Team / Academy",
+          audience: "Mérnökcsapatoknak, startupoknak, bootcamp-eknek",
+          priceMo: "17 990 Ft",
+          priceYr: "11 990 Ft",
+          period: "/ fő / hó",
+          cta: "Csapat ajánlat / Demo",
+          helper: "Min. 5 fő · ÁFA-s számla · SSO/SAML felkészítve",
+          features: [
+            "Minden a Pro Builder csomagból",
+            "Csapat-ranglista, előrehaladási LMS riportok",
+            "Saját céges Rails 8 & MCP tananyag-modulok",
+            "Központi számlázás, ülőhely-kezelés és Slack/Discord csatorna",
+            "Dedikált Rails 8 + Kamal 2 architektúra konzultáció"
+          ]
+        }
+      },
+      compareTitle: "Funkció-összehasonlítás",
+      modalTitle: "Rails Academy Pro — Fizetős Indulás Előnézet",
+      modalDesc: "A Stripe fizetési infrastruktúra (Checkout Session + Webhook + jogosultság-kezelő) be van építve a /billing mappába. Add meg az e-mail címed a korai hozzáféréshez, teszteld a kuponkódot (RAILSLAUNCH25), vagy kapcsold be a helyi Pro előnézetet!",
+      emailPlaceholder: "nev@vallalat.hu",
+      couponPlaceholder: "Kuponkód (pl. RAILSLAUNCH25)",
+      applyCoupon: "Alkalmaz",
+      couponApplied: "25% indulási kedvezmény alkalmazva!",
+      couponInvalid: "Próbáld ezt: RAILSLAUNCH25, BUDAPEST2026 vagy AGENTIC50",
+      joinWaitlist: "Korai Pro hozzáférés kérése",
+      unlockDemo: "Pro feloldása most (Helyi teszt)",
+      waitlistSuccess: "Köszönjük! Felvettünk a Rails Academy Pro korai indulási listájára."
+    },
+    ecosystem: {
+      eyebrow: "HIVATALOS ÖKOSZISZTÉMA & KÖZÖSSÉG",
+      title: "A Ruby, a Rails 8, a Figma és az Ágens ökoszisztéma pillérei",
+      subtitle: "Közvetlen hivatalos források, gemek, AI SDK-k, design-referenciák és Rails közösségi csatornák."
+    },
+    cert: {
+      title: "Rails Academy Tanúsítvány",
+      subtitle: "Töltsd le vagy nyomtasd ki a személyre szabott, trilingvális Ruby on Rails 8 & Agentic Engineering tanúsítványodat.",
+      namePlaceholder: "Neved a tanúsítványon",
+      generate: "Tanúsítvány letöltése (SVG)"
+    },
+    footer: {
+      tagline: "Trilingvális, interaktív Ruby on Rails 8 & Ágens-alapú mérnöki akadémia magyar, angol és kínai fejlesztőknek.",
+      colLearn: "Tanulás",
+      colAgentic: "Ágens Rails",
+      colLaunch: "Pro & Infrastruktúra",
+      colCommunity: "Közösség",
+      rights: "MIT Licenc · Ruby on Rails Academy · Készült Refero & Figma alapokon."
+    }
+  },
+  en: {
+    brandName: "Rails Academy",
+    brandTag: "HU · EN · 中文",
+    nav: {
+      curriculum: "Curriculum (54)",
+      arcade: "Arcade",
+      agentic: "Agentic Studio",
+      weather: "Weather Lab",
+      pricing: "Pro & Launch",
+      ecosystem: "Ecosystem",
+      startCta: "Start learning"
+    },
+    hero: {
+      eyebrow: "RUBY ON RAILS ACADEMY · TRILINGUAL & AGENTIC-NATIVE COURSE",
+      titleLine1: "Master Rails 8",
+      titleLine2: "step by step, with agents",
+      subtitle: "54 interactive lessons, a live Ruby & Active Record step debugger, the Weather Desk nil vs 0°C simulator, Hotwire, Kamal 2, and Agentic MCP/AI Rails labs — in English, Hungarian, and Simplified Chinese.",
+      ctaPrimary: "Open Lesson 1",
+      ctaAgentic: "Explore Agentic Studio",
+      ctaPro: "Pro Preview & Plans",
+      statLessons: "Interactive lessons",
+      statGames: "Playable labs & games",
+      statLanguages: "Full languages (HU/EN/中文)",
+      statAgentic: "Agentic & MCP modules",
+      stageBadge: "LIVE EXECUTION STAGE · RAILS C DEBUGGER",
+      stageHint: "Try it immediately — step through Ruby & Rails line by line!"
+    },
+    tracks: {
+      eyebrow: "LEARNING PATHS",
+      title: "From your first puts to autonomous Rails 8 agents",
+      subtitle: "A complete Ruby 3.4 & Rails 8 curriculum across 7 tracks: MVC, Hotwire, Solid Trifecta, Kamal 2, the Weather Report capstone, and 9 Agentic AI & SaaS modules.",
+      allTracks: "All lessons",
+      freeOnly: "Free core",
+      proOnly: "Pro & Agentic Pro",
+      searchPlaceholder: "Search lessons (e.g., ActiveRecord, Turbo, Solid Queue, MCP, Kamal, nil)...",
+      completedOf: "completed",
+      openLesson: "Open lesson",
+      proLocked: "Pro preview",
+      freeBadge: "FREE",
+      proBadge: "PRO",
+      agenticBadge: "AGENTIC",
+      doneBadge: "DONE",
+      stepCount: "steps",
+      list: {
+        foundations: { name: "1. Ruby & Rails Foundations", desc: "Objects, symbols, blocks/lambdas, `unless`, arrays & hashes, modules/mixins, `&.` nil safety, pattern matching, rescue, and Rails philosophy." },
+        mvc: { name: "2. Rails MVC & Active Record", desc: "RESTful routes, controllers & Strong Parameters, migrations, associations, validations, N+1 prevention with `includes`, ERB, and `rails c`." },
+        hotwire: { name: "3. Hotwire & Solid Trifecta", desc: "Turbo Drive & Frames, real-time Turbo Streams, Stimulus JS, Active Job & Solid Queue, Action Mailer/Text, Action Cable, and Solid Cache." },
+        production: { name: "4. Production Rails 8 & Weather Capstone", desc: "Rails 8 Auth, Kamal 2, Active Storage, API mode, multi-tenant scopes, I18n, Service objects, tests, SQLite WAL + 6-part Weather ActiveRecord capstone." },
+        llm: { name: "5. LLM SDKs & Streaming in Ruby", desc: "Anthropic Ruby SDK, OpenAI / RubyLLM live streaming into Turbo Streams, and structured JSON Tool schemas." },
+        agentic: { name: "6. Agentic Rails Systems (NEW)", desc: "ReAct tool-calling loops, building an MCP server in Ruby/Rails, Solid Queue multi-agent orchestration, test-driven self-healing, pgvector RAG, and Pundit policies." },
+        extensions: { name: "7. Industrial SaaS Pro Extensions (NEW)", desc: "High-throughput Rails 8 indexing & performance, Stripe + Pay gem SaaS billing, and the Autonomous Rails SaaS Auditor capstone." }
+      }
+    },
+    workbench: {
+      eyebrow: "INTERACTIVE WORKBENCH",
+      codeTitle: "app/models/lesson.rb",
+      stateTitle: "ActiveRecord / MVC State",
+      terminalTitle: "Simulated rails c Terminal",
+      explainTitle: "What’s happening on this step",
+      agenticNoteTitle: "Agentic Rails Application",
+      btnStepBack: "Back",
+      btnStepNext: "Next step",
+      btnPlay: "Auto-play",
+      btnPause: "Pause",
+      btnReset: "Reset",
+      btnCopy: "Copy code",
+      copied: "Copied!",
+      btnPrevLesson: "Previous lesson",
+      btnNextLesson: "Next lesson",
+      quizTitle: "Quick Check",
+      quizCorrect: "Correct! +25 XP — lesson marked complete.",
+      quizWrong: "Not quite — review the explanation and try again!",
+      markComplete: "Mark lesson complete",
+      completedLabel: "Completed ✓",
+      proGateTitle: "Rails Academy Pro Module",
+      proGateDesc: "This advanced Agentic / SaaS lab is prepared for the upcoming Pro launch. Unlock it instantly with Founder Preview Mode, or join early access.",
+      proUnlockBtn: "View Pro Plans / Unlock Preview",
+      mentorTitle: "Rails Agent Mentor",
+      mentorSubtitle: "Built-in deterministic guide + BYOK (OpenAI / Anthropic / Gemini / LM Studio)",
+      mentorPlaceholder: "Ask about this Rails lesson or request an agentic prompt...",
+      mentorSend: "Send",
+      mentorActions: {
+        mvc: "Explain MVC / ActiveRecord flow",
+        agentic: "Wrap as an MCP / Solid Queue tool",
+        agentsMd: "Generate an AGENTS.md Rails rule",
+        audit: "Audit for N+1 / Strong Params / nil risks"
+      }
+    },
+    arcade: {
+      eyebrow: "INTERACTIVE ARCADE · 42+ PRACTICE SCENARIOS",
+      title: "Build Rails 8 reflexes by playing, not just reading",
+      subtitle: "Think like a Staff Rails engineer: live Weather Desk nil vs 0°C simulator, line-ordering Code Builder, Output Predictor, ActiveRecord & Strong Params Arena, and Agentic Labs.",
+      tabs: {
+        weather: "Weather Desk Lab",
+        builder: "Code Builder",
+        predict: "Output Predictor",
+        activerecord: "ActiveRecord & Params",
+        agentRouter: "Agent Router Lab",
+        mcpLab: "MCP & Security Lab"
+      },
+      scoreLabel: "Score",
+      streakLabel: "Streak",
+      checkAnswer: "Check answer",
+      nextChallenge: "Next challenge",
+      showHint: "Show hint",
+      moveUp: "Up",
+      moveDown: "Down",
+      weather: {
+        title: "Weather Desk — Live Ruby `nil` vs `0°C` ActiveRecord Simulator",
+        desc: "Zero degrees is a real freezing reading; an offline sensor is `nil`. Toggle stations, drag sliders into a cold snap, force a tie, or trigger a total outage and watch Ruby/ActiveRecord handle every edge case.",
+        hill: "Hill Station",
+        park: "City Park",
+        lake: "Lake Sensor",
+        online: "Online (Integer)",
+        offline: "Offline (nil)",
+        presetCold: "Cold snap (−7, −2, Offline)",
+        presetTie: "Tie (18, 18, 12)",
+        presetZero: "Zero vs Offline (0, −4, Offline)",
+        presetOutage: "Total outage (All nil)",
+        winnerLabel: "Warmest active station",
+        noData: "No data (`nil` — every sensor is offline)",
+        bugNote: "Classic Ruby trap: calling `nil.to_i` silently turns a missing sensor into `0`, making an offline lake look warmer than −7°C on the hill and −2°C in the park! Always filter with `.compact` or `where.not(temp_c: nil)`."
+      }
+    },
+    agenticStudio: {
+      eyebrow: "AGENTIC-NATIVE RAILS 8 STUDIO",
+      title: "Build reliable AI agents and MCP servers in Ruby on Rails",
+      subtitle: "Why is Rails 8 a superpower for AI agents? Because Solid Queue background jobs, Turbo Streams live UX, Pundit authorization policies, and `bin/rails test` + RuboCop give agents rock-solid guardrails out of the box.",
+      tabGemfile: "Gemfile",
+      tabCode: "app/services/agent.rb",
+      tabAgents: "AGENTS.md / Prompt",
+      tabArch: "Agent Loop",
+      copySnippet: "Copy blueprint",
+      proKitNote: "Pro Blueprint Kit — Includes full Minitest/RSpec test suite and CI verification harness."
+    },
+    pricing: {
+      eyebrow: "PAID LAUNCH ARCHITECTURE · PRO & TEAM",
+      title: "Free open core. Monetization-ready Pro tiers.",
+      subtitle: "All 49 free lessons and core arcade labs stay free forever. Advanced Pro Agentic & SaaS labs, live AI Mentor relay, verified certificates, and team analytics are wired for one-switch Stripe launch.",
+      monthly: "Monthly",
+      annual: "Annual",
+      saveBadge: "Save 35%",
+      founderSwitchLabel: "Founder Preview Mode (unlock Pro locally for testing):",
+      founderActive: "Active — All Pro modules unlocked",
+      founderInactive: "Inactive — Standard Free user view",
+      plans: {
+        free: {
+          name: "Community",
+          audience: "For solo learners & full-stack builders",
+          priceMo: "$0",
+          priceYr: "$0",
+          period: "/ forever",
+          cta: "Current Plan",
+          helper: "No card required · Full HU / EN / 中文 access",
+          features: [
+            "49 free Ruby & Rails 8 lessons (MVC, Hotwire, Kamal 2, Agentic Core)",
+            "Interactive Step-Through Debugger & simulated rails c",
+            "Weather Desk `nil` vs `0°C` Simulator & Core Arcade",
+            "Local progress tracking + JSON export/import",
+            "Full trilingual interface (English, Hungarian, Chinese)"
+          ]
+        },
+        pro: {
+          name: "Pro Builder",
+          badge: "Popular",
+          audience: "For Rails 8 engineers & AI SaaS founders",
+          priceMo: "$19",
+          priceYr: "$12",
+          period: "/ month",
+          cta: "Join Pro Launch",
+          helper: "Stripe Checkout + Pay gem + promo codes pre-wired in /billing",
+          features: [
+            "Everything in Community",
+            "All Pro Agentic & SaaS labs (pgvector RAG, Pundit Policy, Perf Indexing, Stripe/Pay, SaaS Auditor)",
+            "Unlimited Rails AI Mentor (BYOK + cloud proxy ready)",
+            "Downloadable Gemfile + MCP + AGENTS.md starter kits",
+            "Verified Rails Academy completion certificate (SVG/Print)"
+          ]
+        },
+        team: {
+          name: "Team / Academy",
+          audience: "For engineering teams & bootcamps",
+          priceMo: "$49",
+          priceYr: "$32",
+          period: "/ seat / mo",
+          cta: "Request Team Access",
+          helper: "Min. 5 seats · Invoice billing · SSO/SAML ready",
+          features: [
+            "Everything in Pro Builder",
+            "Team leaderboard & LMS completion analytics",
+            "Custom internal Rails 8 & MCP curriculum tracks",
+            "Centralized billing, seat management & Slack/Discord channel",
+            "Dedicated Rails 8 + Kamal 2 architecture review session"
+          ]
+        }
+      },
+      compareTitle: "Feature comparison",
+      modalTitle: "Rails Academy Pro — Paid Launch Preview",
+      modalDesc: "Stripe Checkout, Webhook entitlement sync, and plan gating are scaffolded in /billing. Join early access, test promo codes (RAILSLAUNCH25), or toggle Founder Preview Mode to inspect all Pro labs right now.",
+      emailPlaceholder: "you@company.com",
+      couponPlaceholder: "Promo code (e.g. RAILSLAUNCH25)",
+      applyCoupon: "Apply",
+      couponApplied: "25% launch discount applied!",
+      couponInvalid: "Try RAILSLAUNCH25, BUDAPEST2026, or AGENTIC50",
+      joinWaitlist: "Join Pro Early Access",
+      unlockDemo: "Unlock Pro Now (Local Preview)",
+      waitlistSuccess: "You’re on the Rails Academy Pro early-launch list!"
+    },
+    ecosystem: {
+      eyebrow: "OFFICIAL ECOSYSTEM & COMMUNITY",
+      title: "Built on the Ruby, Rails 8, Figma & Agentic ecosystem",
+      subtitle: "Direct links to official Ruby/Rails guides, Hotwire, Kamal 2, AI SDKs, design references, and developer communities."
+    },
+    cert: {
+      title: "Rails Academy Certificate",
+      subtitle: "Download or print your personalized trilingual Ruby on Rails 8 & Agentic Engineering certificate.",
+      namePlaceholder: "Your full name on the certificate",
+      generate: "Download Certificate (SVG)"
+    },
+    footer: {
+      tagline: "Trilingual, interactive Ruby on Rails 8 & Agentic Engineering Academy for English, Hungarian, and Chinese builders.",
+      colLearn: "Learn",
+      colAgentic: "Agentic Rails",
+      colLaunch: "Pro & Billing",
+      colCommunity: "Community",
+      rights: "MIT License · Ruby on Rails Academy · Crafted with Refero & Figma."
+    }
+  },
+  zh: {
+    brandName: "Rails Academy",
+    brandTag: "HU · EN · 中文",
+    nav: {
+      curriculum: "课程体系 (54)",
+      arcade: "互动实验室",
+      agentic: "智能体工坊",
+      weather: "气象站模拟",
+      pricing: "Pro 与商业化",
+      ecosystem: "生态资源",
+      startCta: "开始学习"
+    },
+    hero: {
+      eyebrow: "RUBY ON RAILS ACADEMY · 三语互动与智能体原生 RAILS 8 学院",
+      titleLine1: "掌握 Ruby on Rails 8",
+      titleLine2: "逐行演练，迈向智能体工程",
+      subtitle: "54 节互动课程、内置 Ruby 与 Active Record 单步调试器、气象站 nil 对比 0°C 模拟器、Hotwire、Kamal 2 与 Agentic MCP/Rails 实战模块——完整支持匈牙利语、英语与简体中文。",
+      ctaPrimary: "打开第 1 课",
+      ctaAgentic: "探索智能体工坊",
+      ctaPro: "Pro 方案与付费预览",
+      statLessons: "互动课程",
+      statGames: "实战小游戏与实验",
+      statLanguages: "完整三语 (HU/EN/中文)",
+      statAgentic: "智能体与 MCP 模块",
+      stageBadge: "实时执行舞台 · RAILS C 单步调试器",
+      stageHint: "立即体验——逐行追踪 Ruby 与 Rails 状态！"
+    },
+    tracks: {
+      eyebrow: "系统化学习路径",
+      title: "从第一行 puts 到自主运行的 Rails 8 智能体",
+      subtitle: "覆盖 Ruby 3.4 与 Rails 8 的 7 大核心赛道：MVC、Hotwire、Solid 三件套、Kamal 2、气象站综合项目及 9 节 Agentic AI 与 SaaS 进阶模块。",
+      allTracks: "全部课程",
+      freeOnly: "免费核心课",
+      proOnly: "Pro 与智能体进阶",
+      searchPlaceholder: "搜索课程（如 ActiveRecord、Turbo、Solid Queue、MCP、Kamal、nil）...",
+      completedOf: "已完成",
+      openLesson: "打开课程",
+      proLocked: "Pro 预览",
+      freeBadge: "免费",
+      proBadge: "PRO",
+      agenticBadge: "智能体",
+      doneBadge: "已完成",
+      stepCount: "步",
+      list: {
+        foundations: { name: "1. Ruby 与 Rails 基础", desc: "对象与符号、代码块/Lambda、`unless`、数组与哈希、模块混入、`&.` 空安全、模式匹配、异常捕获与 Rails 哲学。" },
+        mvc: { name: "2. Rails MVC 与 Active Record", desc: "RESTful 路由、控制器与强参数、数据迁移、模型关联、数据校验、防止 N+1 的 `includes`、ERB 视图与控制台。" },
+        hotwire: { name: "3. Hotwire 与 Solid 三件套", desc: "Turbo Drive 与 Frames、实时 Turbo Streams、Stimulus JS、Active Job 与 Solid Queue、Action Mailer/Text、Action Cable 与 Solid Cache。" },
+        production: { name: "4. 生产级 Rails 8 与气象站项目", desc: "内置认证、Kamal 2 零停机部署、Active Storage、API 模式、多租户、三语 I18n、服务对象、测试、SQLite WAL 及 6 节气象站综合项目。" },
+        llm: { name: "5. Ruby AI SDK 与流式响应", desc: "Anthropic Ruby SDK、OpenAI / RubyLLM 实时推送至 Turbo Streams，以及结构化 JSON 工具 Schema。" },
+        agentic: { name: "6. 智能体 Rails 系统（新增）", desc: "Ruby ReAct 工具循环、构建 Rails MCP 服务器、Solid Queue 多智能体编排、测试驱动自修复、pgvector RAG 与 Pundit 零信任权限。" },
+        extensions: { name: "7. 工业级 SaaS Pro 扩展（新增）", desc: "高并发 Rails 8 索引与性能优化、Stripe 与 Pay Gem 订阅计费，以及自主 Rails SaaS 审计智能体终极项目。" }
+      }
+    },
+    workbench: {
+      eyebrow: "互动代码工作台",
+      codeTitle: "app/models/lesson.rb",
+      stateTitle: "ActiveRecord / MVC 状态",
+      terminalTitle: "模拟 rails c 终端",
+      explainTitle: "当前步骤解析",
+      agenticNoteTitle: "智能体 Rails 应用场景",
+      btnStepBack: "上一步",
+      btnStepNext: "下一步",
+      btnPlay: "自动播放",
+      btnPause: "暂停",
+      btnReset: "重置",
+      btnCopy: "复制代码",
+      copied: "已复制！",
+      btnPrevLesson: "上一课",
+      btnNextLesson: "下一课",
+      quizTitle: "随堂快速检测",
+      quizCorrect: "回答正确！+25 XP — 本课已标记完成。",
+      quizWrong: "还差一点——看看解析再试一次！",
+      markComplete: "标记本课已完成",
+      completedLabel: "已完成 ✓",
+      proGateTitle: "Rails Academy Pro 进阶模块",
+      proGateDesc: "本进阶智能体 / SaaS 实验已为即将上线的 Pro 付费版做好准备。你可以开启创始人预览模式立即体验，或加入早鸟名单。",
+      proUnlockBtn: "查看 Pro 方案 / 解锁预览",
+      mentorTitle: "Rails 智能体导师",
+      mentorSubtitle: "内置离线解析 + BYOK（支持 OpenAI / Anthropic / Gemini / LM Studio）",
+      mentorPlaceholder: "询问本课 Rails 概念或生成智能体提示词...",
+      mentorSend: "发送",
+      mentorActions: {
+        mvc: "解析本课 MVC 与 ActiveRecord 流程",
+        agentic: "封装为 MCP / Solid Queue 工具",
+        agentsMd: "生成 AGENTS.md Rails 规范",
+        audit: "检查 N+1 / 强参数 / nil 风险"
+      }
+    },
+    arcade: {
+      eyebrow: "互动游戏实验场 · 42+ 实战题库",
+      title: "在实战游戏中练就 Rails 8 工程直觉",
+      subtitle: "涵盖气象站 nil 对比 0°C 模拟器、代码重排 Code Builder、输出预测、ActiveRecord 与强参数竞技场、智能体路由与 MCP 安全实验。",
+      tabs: {
+        weather: "气象站模拟",
+        builder: "代码构建器",
+        predict: "输出预测",
+        activerecord: "ActiveRecord 与强参数",
+        agentRouter: "智能体路由",
+        mcpLab: "MCP 与安全实验"
+      },
+      scoreLabel: "得分",
+      streakLabel: "连胜",
+      checkAnswer: "检查答案",
+      nextChallenge: "下一题",
+      showHint: "查看提示",
+      moveUp: "上移",
+      moveDown: "下移",
+      weather: {
+        title: "Weather Desk — Ruby `nil` 对比 `0°C` 与 ActiveRecord 实时模拟器",
+        desc: "0°C 是真实冰点读数，离线传感器则是 `nil`！切换站点开关、拖动滑块制造寒潮、平局或全部离线，实时观察 Ruby/ActiveRecord 如何处理边界条件。",
+        hill: "山顶站 (Hill)",
+        park: "公园站 (Park)",
+        lake: "湖畔站 (Lake)",
+        online: "在线 (Integer)",
+        offline: "离线 (nil)",
+        presetCold: "寒潮 (−7, −2, 离线)",
+        presetTie: "平局 (18, 18, 12)",
+        presetZero: "零度对比离线 (0, −4, 离线)",
+        presetOutage: "全部中断 (全 nil)",
+        winnerLabel: "最温暖的在线站点",
+        noData: "无数据（`nil` — 所有传感器均已离线）",
+        bugNote: "经典 Ruby 陷阱：对缺失值调用 `nil.to_i` 会悄悄变成 `0`，导致寒潮中离线湖畔站竟比 −7°C 和 −2°C 更暖！务必先用 `.compact` 或 `where.not(temp_c: nil)` 过滤。"
+      }
+    },
+    agenticStudio: {
+      eyebrow: "智能体原生 RAILS 8 工坊",
+      title: "用 Ruby on Rails 构建高可靠 AI 智能体与 MCP 服务器",
+      subtitle: "为什么 Rails 8 极度适合 AI 智能体应用？Solid Queue 后台编排、Turbo Streams 实时推送、Pundit 零信任权限以及 `bin/rails test` + RuboCop 闭环让全栈智能体一步到位。",
+      tabGemfile: "Gemfile",
+      tabCode: "app/services/agent.rb",
+      tabAgents: "AGENTS.md / 提示词",
+      tabArch: "智能体闭环",
+      copySnippet: "复制工程模板",
+      proKitNote: "Pro 工程套件 — 包含完整 Minitest/RSpec 测试套件与 CI 自动校验脚本。"
+    },
+    pricing: {
+      eyebrow: "付费商业化架构就绪 · PRO 与团队版",
+      title: "免费开源核心，随时一键开启 Pro 付费扩展",
+      subtitle: "49 节核心课程与基础实验室永久免费。进阶智能体与 SaaS 实验、AI 导师云代理、认证证书与团队分析已内置 Stripe 付费架构。",
+      monthly: "按月付费",
+      annual: "按年付费",
+      saveBadge: "省 35%",
+      founderSwitchLabel: "创始人预览模式（本地解锁全部 Pro 功能）：",
+      founderActive: "已开启 — 全部 Pro 模块可用",
+      founderInactive: "未开启 — 普通免费用户视图",
+      plans: {
+        free: {
+          name: "Community 社区版",
+          audience: "适合个人学习者与全栈开发者",
+          priceMo: "¥0",
+          priceYr: "¥0",
+          period: "/ 永久免费",
+          cta: "当前方案",
+          helper: "无需绑定银行卡 · 完整三语支持",
+          features: [
+            "49 节免费 Ruby 与 Rails 8 课程（MVC、Hotwire、Kamal 2、智能体基础）",
+            "互动单步调试器与模拟 rails c 控制台",
+            "气象站 `nil` 对比 `0°C` 模拟器与核心游戏场",
+            "本地学习进度保存 + JSON 导出/导入",
+            "完整匈牙利语 / 英语 / 简体中文界面"
+          ]
+        },
+        pro: {
+          name: "Pro Builder 专业版",
+          badge: "推荐",
+          audience: "适合 Rails 8 工程师与 AI SaaS 创业者",
+          priceMo: "¥139",
+          priceYr: "¥89",
+          period: "/ 月",
+          cta: "加入 Pro 首发",
+          helper: "/billing 目录已预置 Stripe Checkout 与优惠码逻辑",
+          features: [
+            "包含社区版全部功能",
+            "解锁全部 Pro 智能体与 SaaS 实验（pgvector RAG、Pundit 权限、性能索引、Stripe/Pay、审计智能体）",
+            "无限次 Rails AI 导师（支持 BYOK 与云中继）",
+            "可下载 Gemfile + MCP + AGENTS.md 启动套件",
+            "可验证 Rails Academy 三语结业证书（SVG/打印）"
+          ]
+        },
+        team: {
+          name: "Team / Academy 团队版",
+          audience: "适合研发团队、创业公司与技术学院",
+          priceMo: "¥359",
+          priceYr: "¥239",
+          period: "/ 席位 / 月",
+          cta: "申请团队试用",
+          helper: "5 席位起 · 企业发票 · 支持 SSO/SAML 扩展",
+          features: [
+            "包含 Pro Builder 全部功能",
+            "团队排行榜与 LMS 学习进度分析",
+            "定制企业内部 Rails 8 与 MCP 培训模块",
+            "统一账单、席位管理与专属技术频道",
+            "专属 Rails 8 + Kamal 2 架构评审咨询"
+          ]
+        }
+      },
+      compareTitle: "方案功能对比",
+      modalTitle: "Rails Academy Pro — 付费上线预览",
+      modalDesc: "Stripe Checkout、Webhook 权益同步与套餐权限控制已部署在 /billing 目录中。你可以加入早鸟名单、测试优惠码（RAILSLAUNCH25），或直接开启本地 Pro 预览。",
+      emailPlaceholder: "you@company.com",
+      couponPlaceholder: "优惠码（如 RAILSLAUNCH25）",
+      applyCoupon: "验证",
+      couponApplied: "已应用 25% 首发折扣！",
+      couponInvalid: "请尝试输入 RAILSLAUNCH25、BUDAPEST2026 或 AGENTIC50",
+      joinWaitlist: "加入 Pro 早鸟名单",
+      unlockDemo: "立即本地解锁 Pro 体验",
+      waitlistSuccess: "感谢！你已成功加入 Rails Academy Pro 首发早鸟名单。"
+    },
+    ecosystem: {
+      eyebrow: "官方生态与开发者社区",
+      title: "扎根 Ruby、Rails 8、Figma 与智能体技术生态",
+      subtitle: "直达官方指南、Hotwire、Kamal 2、AI SDK、设计系统与全球 Ruby 社区。"
+    },
+    cert: {
+      title: "Rails Academy 结业证书",
+      subtitle: "生成并下载你的个性化三语 Ruby on Rails 8 与智能体工程结业证书。",
+      namePlaceholder: "输入证书上的姓名",
+      generate: "下载证书 (SVG)"
+    },
+    footer: {
+      tagline: "三语互动 Ruby on Rails 8 与智能体工程学院，服务匈牙利语、英语与中文全栈开发者。",
+      colLearn: "课程学习",
+      colAgentic: "智能体 Rails",
+      colLaunch: "Pro 与商业化",
+      colCommunity: "社区链接",
+      rights: "MIT 开源协议 · Ruby on Rails Academy · 基于 Refero 与 Figma 打造。"
+    }
+  }
+};
